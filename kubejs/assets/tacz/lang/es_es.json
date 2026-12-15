@@ -1,0 +1,17 @@
+{
+  "gui.tacz.gun_refit.property_diagrams.sprint_time": "T. Sprint",
+  "config.tacz.common.gun.default_gun_silence_sound_distance": "Distancia Sonido Silenciador Por Defecto",
+  "config.tacz.common.gun.default_gun_silence_sound_distance.desc": "El rango de sonido de disparo con silenciador por defecto (bloques)",
+  "config.tacz.common.ammo.global_speed_modifier": "Modificador Global Velocidad Bala",
+  "config.tacz.common.ammo.global_speed_modifier.desc": "La velocidad inicial de todas las balas se multiplicará por este valor",
+  "config.tacz.common.other.enable_table_filter": "Límite Recetas Mesa Armero Por Defecto",
+  "config.tacz.common.other.enable_table_filter.desc": "Activar o no el límite de recetas de la mesa de armero por defecto",
+  "tooltip.tacz.attachment.laser.color": "Color Láser: %s",
+  "config.tacz.client.render.laser_fadeout": "Efecto Desvanecimiento Láser",
+  "config.tacz.client.render.laser_fadeout.desc": "Aplicar o no el efecto de desvanecimiento en el rayo láser. Desactivar esto puede mejorar el rendimiento del láser con algunos shaders.",
+  "advancement.tacz.gun_smith_table.title": "Donde todo comenzó",
+  "advancement.tacz.attachment_workbench.title": "Rizando el rizo",
+  "advancement.tacz.ammo_workbench.title": "Brillo de Pólvora",
+  "tacz.gun.timeless50.name": "§6Timeless .50 Tipo-Z",
+  "tacz.attachment.scope_1873_6x.name": "§5Mira Springfield Vintage"
+}

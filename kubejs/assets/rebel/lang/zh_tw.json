@@ -1,0 +1,22 @@
+{
+  "rebel.attachment.bayonet_macd1": "MACD1 刺刀",
+  "rebel.attachment.rs1_axe": "RS1-L 戰斧",
+  "rebel.attachment.scope_70s": "70s 瞄準鏡 (坦克頭)",
+  "rebel.attachment.stock_sp": "Hsp/Lss 輕型槍托",
+  "rebel.attachment.stock_spa": "Lss 槍托",
+  "rebel.ammo.20shdb.name": "20shD (龍息彈)",
+  "rebel.ammo.20shhe.name": "20shB (高爆彈)",
+  "rebel.ammo.56tap.name": "5.6x48mm (鎢合金穿甲彈)",
+  "rebel.ammo.200rl.name": "200rl 點火",
+  "rebel.ammo.105ac.name": "HW 105mm 砲兵支援",
+  "rebel.ammo.75b.name": "7.5mm 子彈",
+  "rebel.gun.mta.name": "MTA 榴彈發射器",
+  "rebel.gun.fmc.name": "FMC 噴火器",
+  "rebel.gun.t70th.name": "坦克頭",
+  "rebel.gun.rs1db.name": "Rs1-L (龍息彈)",
+  "rebel.gun.rs1mahe.name": "Rs1-MA (高爆彈)",
+  "rebel.gun.bq01.name": "105mm 砲兵支援",
+  "rebel.gun.sqg01.name": "SQG-01 氣槍",
+  "rebel.gun.lss.desc": "HSP 改裝套件，使用 .45ACP",
+  "rebel.gun.lmg31b.desc": "彈雨來襲！！！"
+}

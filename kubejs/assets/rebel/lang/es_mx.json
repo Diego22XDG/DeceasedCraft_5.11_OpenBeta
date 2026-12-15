@@ -1,0 +1,22 @@
+{
+  "rebel.attachment.bayonet_macd1": "Bayoneta MACD1",
+  "rebel.attachment.rs1_axe": "Hacha RS1-L",
+  "rebel.attachment.scope_70s": "Mira 70s (Cabeza de Tanque)",
+  "rebel.attachment.stock_sp": "Culata Ligera Hsp/Lss",
+  "rebel.attachment.stock_spa": "Culata Lss",
+  "rebel.ammo.20shdb.name": "20shD (Aliento de Dragón)",
+  "rebel.ammo.20shhe.name": "20shB (Alto Explosivo)",
+  "rebel.ammo.56tap.name": "5.6x48mm (Penetradores de Aleación de Tungsteno)",
+  "rebel.ammo.200rl.name": "Ignición 200rl",
+  "rebel.ammo.105ac.name": "Soporte de Artillería HW 105mm",
+  "rebel.ammo.75b.name": "Bala de 7.5mm",
+  "rebel.gun.mta.name": "Lanzagranadas MTA",
+  "rebel.gun.fmc.name": "Lanzallamas FMC",
+  "rebel.gun.t70th.name": "Cabeza de Tanque",
+  "rebel.gun.rs1db.name": "Rs1-L (Aliento de Dragón)",
+  "rebel.gun.rs1mahe.name": "Rs1-MA (Alto Explosivo)",
+  "rebel.gun.bq01.name": "Soporte de Artillería 105mm",
+  "rebel.gun.sqg01.name": "Rifle de Aire SQG-01",
+  "rebel.gun.lss.desc": "Kit de modificación HSP, usa .45ACP",
+  "rebel.gun.lmg31b.desc": "¡¡¡Lluvia de plomo!!!"
+}

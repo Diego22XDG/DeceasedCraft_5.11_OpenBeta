@@ -1,0 +1,5 @@
+{
+  "parcool.config.c.show_light_hud_always": "總是顯示簡易體力 HUD",
+  "parcool.config.c.enable_stamina_exhaustion_penalty": "啟用體力耗盡時的減速懲罰",
+  "parcool.config.c.lowest_fall_distance_for_breakfall": "觸發著地受身的最小墜落距離"
+}

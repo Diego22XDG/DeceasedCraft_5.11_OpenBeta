@@ -1,0 +1,20 @@
+{
+  "gui.refinedstorage.jei.transfer.autocrafting_available": "自動合成可用",
+  "gui.refinedstorage.jei.transfer.request_autocrafting": "CTRL + 點擊以請求自動合成",
+  "gui.refinedstorage.jei.transfer.request_autocrafting_mac": "CMD + 點擊以請求自動合成",
+  "misc.refinedstorage.fluidmode": "流體模式",
+  "sidebutton.refinedstorage.grid.sorting.type.3": "InventoryTweaks 排序",
+  "sidebutton.refinedstorage.grid.search_box_mode.4": "JEI 同步（雙向）",
+  "sidebutton.refinedstorage.grid.search_box_mode.5": "JEI 同步（雙向且自動聚焦）",
+  "item.refinedstorage.cover": "裝飾板",
+  "item.refinedstorage.hollow_cover": "中空裝飾板",
+  "commands.refinedstorage.network.list.pos": "網路座標 X: %d, Y: %d, Z: %d",
+  "commands.refinedstorage.network.list.tick_times": "平均 Tick 時間: %s ms。平均 TPS: %s",
+  "commands.refinedstorage.network.list.autocrafting_tasks": "%s 個任務",
+  "commands.refinedstorage.network.list.nodes": "%s 個節點",
+  "commands.refinedstorage.network.list.energy_usage": "能量消耗: %s",
+  "commands.refinedstorage.network.get.error.not_found": "找不到網路。",
+  "commands.refinedstorage.network.autocrafting.get.error.not_found": "找不到任務。",
+  "commands.refinedstorage.network.autocrafting.cancel.single": "已取消 %d 個任務。",
+  "commands.refinedstorage.network.autocrafting.cancel.multiple": "已取消 %d 個任務。"
+}

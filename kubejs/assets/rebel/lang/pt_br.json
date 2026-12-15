@@ -1,0 +1,22 @@
+{
+  "rebel.attachment.bayonet_macd1": "Baioneta MACD1",
+  "rebel.attachment.rs1_axe": "Machado RS1-L",
+  "rebel.attachment.scope_70s": "Mira 70s (Cabeça de Tanque)",
+  "rebel.attachment.stock_sp": "Coronha Leve Hsp/Lss",
+  "rebel.attachment.stock_spa": "Coronha Lss",
+  "rebel.ammo.20shdb.name": "20shD (Sopro de Dragão)",
+  "rebel.ammo.20shhe.name": "20shB (Alto Explosivo)",
+  "rebel.ammo.56tap.name": "5.6x48mm (Penetradores de Liga de Tungstênio)",
+  "rebel.ammo.200rl.name": "Ignição 200rl",
+  "rebel.ammo.105ac.name": "Suporte de Artilharia HW 105mm",
+  "rebel.ammo.75b.name": "Bala de 7.5mm",
+  "rebel.gun.mta.name": "Lança-granadas MTA",
+  "rebel.gun.fmc.name": "Lança-chamas FMC",
+  "rebel.gun.t70th.name": "Cabeça de Tanque",
+  "rebel.gun.rs1db.name": "Rs1-L (Sopro de Dragão)",
+  "rebel.gun.rs1mahe.name": "Rs1-MA (Alto Explosivo)",
+  "rebel.gun.bq01.name": "Suporte de Artilharia 105mm",
+  "rebel.gun.sqg01.name": "Arma de Ar SQG-01",
+  "rebel.gun.lss.desc": "Kit de modificação HSP, usa .45ACP",
+  "rebel.gun.lmg31b.desc": "¡¡¡Chuva de balas!!!"
+}
