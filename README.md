@@ -23,6 +23,8 @@ If you couldn't find the existing language file, create a new file named with yo
 
 The mods we already have are in the [assets folder](kubejs/assets).
 
+**Immersive Vehicles:** please don't send those translations here, because they're very large. Send them to the [mod's author](https://github.com/DonBruce64/MinecraftTransportSimulator) or the vehicle pack's author instead, so everyone who uses the mod gets them.
+
 ## Rules
 
 Only translate the text on the **right**:
