@@ -1,0 +1,25 @@
+name: Check en_us.json file
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  en-us-unchanged:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 2
+
+      - name: Make sure en_us.json was not changed
+        run: |
+          changed=$(git diff --name-only --no-renames HEAD^1 HEAD -- ':(icase)*en_us.json')
+          if [ -n "$changed" ]; then
+            echo "::error::Please undo your changes to en_us.json. Only edit your own language file."
+            echo "$changed"
+            exit 1
+          fi
+          echo "en_us.json was not changed."
