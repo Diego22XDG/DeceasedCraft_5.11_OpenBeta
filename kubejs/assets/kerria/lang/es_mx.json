@@ -1,0 +1,16 @@
+{
+  "kerria.enabled": "Activado",
+  "kerria.enabled.tooltip": "Activa o desactiva Kerria.",
+  "kerria.fastUpload": "Subida rápida de texturas",
+  "kerria.fastUpload.tooltip": "Optimiza la subida de texturas de la CPU a la GPU con búferes mapeados de forma persistente y objetos de búfer de píxeles.\n\nRequiere OpenGL 4.5 o ARB_direct_state_access y ARB_buffer_storage.",
+  "kerria.fastLightTextureUpload": "Subida rápida de texturas de luz",
+  "kerria.fastLightTextureUpload.tooltip": "Si está activado, aplica la optimización de subida rápida de texturas también a las texturas de luz.",
+  "kerria.cache": "Caché de texturas animadas",
+  "kerria.cache.tooltip": "Guarda en caché las texturas ya subidas para evitar subirlas de nuevo de la CPU a la GPU, y copia las subtexturas directamente dentro de la memoria de la GPU.\n\nRequiere OpenGL 4.5 o ARB_direct_state_access, ARB_copy_image y ARB_texture_storage.",
+  "kerria.bufferSize": "Tamaño del búfer",
+  "kerria.bufferSize.tooltip": "Indica el tamaño del búfer mapeado de forma persistente, en KB.",
+  "kerria.minCacheSize": "Tamaño mínimo de caché",
+  "kerria.minCacheSize.tooltip": "Indica el tamaño inicial de la caché de texturas animadas.",
+  "kerria.maxCacheSize": "Tamaño máximo de caché",
+  "kerria.maxCacheSize.tooltip": "Indica el tamaño máximo de la caché de texturas animadas."
+}

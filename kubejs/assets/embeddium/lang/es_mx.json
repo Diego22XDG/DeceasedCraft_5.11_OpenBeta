@@ -1,0 +1,20 @@
+{
+  "embeddium.conflicting_mod": "Emberbium detectó mods que se sabe que causan problemas de renderizado o cierres inesperados. Se recomienda desinstalarlos. Consulta la lista de abajo.",
+  "embeddium.conflicting_mod_list": "[{2}]",
+  "embeddium.search_bar_empty": "Buscar opciones...",
+  "embeddium.options.added_by_mod_string": "Añadido por el mod: %s",
+  "embeddium.options.fullscreen.resolution.tooltip": "Controla la resolución del juego en modo de pantalla completa.",
+  "embeddium.options.use_quad_normals_for_lighting.name": "Sombreado preciso de caras",
+  "embeddium.options.use_quad_normals_for_lighting.tooltip": "Si está activado, Emberbium aplicará el sombreado a las caras de bloques no vanilla según la dirección real hacia la que miran, no según su eje. Esto puede mejorar la calidad de la iluminación cuando el sistema de iluminación experimental de Forge está desactivado (recomendado para un mejor rendimiento).\n\nNo tiene efecto si el sistema de iluminación experimental está activado.",
+  "embeddium.options.use_render_pass_optimization.name": "Optimizar pases de renderizado",
+  "embeddium.options.use_render_pass_optimization.tooltip": "Si está activado, Emberbium detectará las caras de modelos de bloques marcadas como transparentes (o translúcidas) cuando su textura en realidad es opaca (o transparente) y usará automáticamente un pase de renderizado más eficiente.\n\nEsta optimización no tiene efecto cuando hay un paquete de shaders activo.",
+  "embeddium.options.use_hidden_block_skip.name": "Omitir bloques ocultos al generar mallas",
+  "embeddium.options.use_hidden_block_skip.tooltip": "Si está activado, Emberbium omite el procesado del modelo de los bloques cuyas seis caras están cubiertas por bloques vecinos.",
+  "embeddium.options.chunk_fade_in.name": "Aparición gradual de chunks",
+  "embeddium.options.chunk_fade_in.tooltip": "Si está activado, los chunks recién cargados aparecen poco a poco desde la niebla en lugar de aparecer de golpe. Los chunks que no están apareciendo no tienen ningún coste adicional.\n\nNo tiene efecto cuando hay un paquete de shaders activo.",
+  "embeddium.options.chunk_fade_in_duration.name": "Duración de la aparición de chunks",
+  "embeddium.options.chunk_fade_in_duration.tooltip": "Cuánto tardan en aparecer los chunks recién cargados cuando la aparición gradual de chunks está activada.",
+  "embeddium.options.chunk_fade_in_duration.value": "%s ms",
+  "embeddium.options.menu_animations.name": "Animaciones del menú",
+  "embeddium.options.menu_animations.tooltip": "Si está desactivado, se quitarán todas las animaciones suaves del menú."
+}
